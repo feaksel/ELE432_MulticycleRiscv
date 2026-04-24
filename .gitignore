@@ -1,0 +1,17 @@
+transcript
+vsim.wlf
+work/
+modelsim.ini
+*.bak
+*.log
+*.cr.mti
+db/
+incremental_db/
+output_files/
+*.qws
+*.jdi
+*.smsg
+*.summary
+*.rpt
+controller_testbench.sv
+controller.tv

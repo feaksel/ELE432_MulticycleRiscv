@@ -1,0 +1,159 @@
+m255
+K4
+z2
+!s12c _opt
+Z0 !s99 nomlopt
+!s11f vlog 2025.2 2025.05, May 31 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dC:/Users/furka/Projects/ELE432_MulticycleRiscv/simulation/questa
+T_opt
+!i145 1
+!i144 0
+!s110 1777035667
+VXS<;Vf=@L3_k=0L4nLHAV2
+04 9 4 work testbench fast 0
+=1-f80dacb401f7-69eb6991-2f9-7424
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM10U5 
+!s135 nogc
+o-quiet -auto_acc_if_foreign -work work -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work +acc
+tCvgOpt 0 defaultOptions 1107585188
+n@_opt
+OL;O;2025.2;82
+valudec
+2C:/Users/furka/Projects/ELE432_MulticycleRiscv/aludec.sv
+Z2 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
+Z3 !s110 1777035663
+!i10b 1
+!s100 <6DeVMm9g8iJaPo0A29Ra0
+I6X1BW47FGQmZ]AEncen]13
+S1
+R1
+Z4 w1776851945
+8C:/Users/furka/Projects/ELE432_MulticycleRiscv/aludec.sv
+FC:/Users/furka/Projects/ELE432_MulticycleRiscv/aludec.sv
+!i122 2
+L0 1 29
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 OL;L;2025.2;82
+r1
+!s85 0
+31
+Z7 !s108 1777035663.000000
+!s107 C:/Users/furka/Projects/ELE432_MulticycleRiscv/aludec.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv|C:/Users/furka/Projects/ELE432_MulticycleRiscv/aludec.sv|
+!i113 0
+Z8 o-sv -work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z9 !s92 -sv -work work +incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z10 tCvgOpt 0 defaultOptions 1085333592
+vcontroller
+2C:/Users/furka/Projects/ELE432_MulticycleRiscv/controller.sv
+R2
+R3
+!i10b 1
+!s100 SaTW54fEKCc[zMmK=cz>?1
+Igjah3g@j90FRNL?WeAF`o1
+S1
+R1
+w1776687694
+8C:/Users/furka/Projects/ELE432_MulticycleRiscv/controller.sv
+FC:/Users/furka/Projects/ELE432_MulticycleRiscv/controller.sv
+!i122 0
+L0 1 52
+R5
+R6
+r1
+!s85 0
+31
+!s108 1777035662.000000
+!s107 C:/Users/furka/Projects/ELE432_MulticycleRiscv/controller.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv|C:/Users/furka/Projects/ELE432_MulticycleRiscv/controller.sv|
+!i113 0
+R8
+R9
+R10
+vinstrdec
+2C:/Users/furka/Projects/ELE432_MulticycleRiscv/instrdec.sv
+R2
+Z11 !s110 1777035664
+!i10b 1
+!s100 6Q0J4lgB;PkL[^Nm]]Wi03
+IRz7hz8;]g=6hh?Y4J4jEe0
+S1
+R1
+w1777031093
+8C:/Users/furka/Projects/ELE432_MulticycleRiscv/instrdec.sv
+FC:/Users/furka/Projects/ELE432_MulticycleRiscv/instrdec.sv
+!i122 3
+L0 1 16
+R5
+R6
+r1
+!s85 0
+31
+Z12 !s108 1777035664.000000
+!s107 C:/Users/furka/Projects/ELE432_MulticycleRiscv/instrdec.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv|C:/Users/furka/Projects/ELE432_MulticycleRiscv/instrdec.sv|
+!i113 0
+R8
+R9
+R10
+vmaindec
+2C:/Users/furka/Projects/ELE432_MulticycleRiscv/maindec.sv
+R2
+R3
+!i10b 1
+!s100 8jBEk2``FhkaIS]>[zFED2
+I;8VWS<MKk_QH`;T;k3`zW2
+S1
+R1
+R4
+8C:/Users/furka/Projects/ELE432_MulticycleRiscv/maindec.sv
+FC:/Users/furka/Projects/ELE432_MulticycleRiscv/maindec.sv
+!i122 1
+L0 1 171
+R5
+R6
+r1
+!s85 0
+31
+R7
+!s107 C:/Users/furka/Projects/ELE432_MulticycleRiscv/maindec.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv|C:/Users/furka/Projects/ELE432_MulticycleRiscv/maindec.sv|
+!i113 0
+R8
+R9
+R10
+vtestbench
+2C:/Users/furka/Projects/ELE432_MulticycleRiscv/ELE432_controller_testbenchsv_14-04-2026.sv
+R2
+R11
+!i10b 1
+!s100 DIHeJIagQBeH=jz91nc]53
+I3O0Z9Y2BHeBgczJegEiJJ2
+S1
+R1
+w1777035545
+8C:/Users/furka/Projects/ELE432_MulticycleRiscv/ELE432_controller_testbenchsv_14-04-2026.sv
+FC:/Users/furka/Projects/ELE432_MulticycleRiscv/ELE432_controller_testbenchsv_14-04-2026.sv
+!i122 4
+L0 6 96
+R5
+R6
+r1
+!s85 0
+31
+R12
+!s107 C:/Users/furka/Projects/ELE432_MulticycleRiscv/ELE432_controller_testbenchsv_14-04-2026.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv|C:/Users/furka/Projects/ELE432_MulticycleRiscv/ELE432_controller_testbenchsv_14-04-2026.sv|
+!i113 0
+R8
+R9
+R10

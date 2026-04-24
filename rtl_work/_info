@@ -1,0 +1,155 @@
+m255
+K4
+z2
+!s12c _opt
+Z0 !s99 nomlopt
+!s11f vlog 2025.2 2025.05, May 31 2025
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z1 dC:/Users/furka/Projects/ELE432_MulticycleRiscv
+T_opt
+!i145 1
+!i144 0
+!s110 1777031922
+VhRd16QncoP;Mk:Nb5XcjG2
+04 9 4 work testbench fast 0
+=1-f80dacb401f7-69eb5aee-3d9-5e84
+R0
+!s12f OEM100
+!s12b OEM100
+!s124 OEM10U5 
+!s135 nogc
+o-quiet -auto_acc_if_foreign -work work -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work +acc
+tCvgOpt 0 defaultOptions 1107585188
+n@_opt
+OL;O;2025.2;82
+R1
+valudec
+Z2 2controller.sv|maindec.sv|aludec.sv|instrdec.sv|ELE432_controller_testbenchsv_14-04-2026.sv
+Z3 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
+Z4 !s110 1777035558
+!i10b 1
+!s100 <6DeVMm9g8iJaPo0A29Ra0
+I^6<zTJjIj@33QRfN?X[j<0
+S1
+R1
+Z5 w1776851945
+8aludec.sv
+Faludec.sv
+!i122 6
+L0 1 29
+Z6 VDg1SIo80bB@j0V0VzS_@n1
+Z7 OL;L;2025.2;82
+r1
+!s85 0
+31
+Z8 !s108 1777035557.000000
+!s107 ELE432_controller_testbenchsv_14-04-2026.sv|instrdec.sv|aludec.sv|maindec.sv|controller.sv|
+Z9 !s90 -sv|controller.sv|maindec.sv|aludec.sv|instrdec.sv|ELE432_controller_testbenchsv_14-04-2026.sv|
+!i113 0
+Z10 o-sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z11 tCvgOpt 0 defaultOptions 1085333592
+vcontroller
+R2
+R3
+!s110 1777035557
+!i10b 1
+!s100 SaTW54fEKCc[zMmK=cz>?1
+I0g7klXjV<C?o`g`DRX9Sa2
+S1
+R1
+w1776687694
+8controller.sv
+Fcontroller.sv
+!i122 6
+L0 1 52
+R6
+R7
+r1
+!s85 0
+31
+R8
+Z12 !s107 ELE432_controller_testbenchsv_14-04-2026.sv|instrdec.sv|aludec.sv|maindec.sv|controller.sv|
+R9
+!i113 0
+R10
+R11
+vinstrdec
+R2
+R3
+R4
+!i10b 1
+!s100 6Q0J4lgB;PkL[^Nm]]Wi03
+IUJo1L]gdL5m2e3m<HYbZZ3
+S1
+R1
+w1777031093
+8instrdec.sv
+Finstrdec.sv
+!i122 6
+L0 1 16
+R6
+R7
+r1
+!s85 0
+31
+R8
+R12
+R9
+!i113 0
+R10
+R11
+vmaindec
+R2
+R3
+R4
+!i10b 1
+!s100 8jBEk2``FhkaIS]>[zFED2
+ILf08Nlo>i_`@VckMoHUBb1
+S1
+R1
+R5
+8maindec.sv
+Fmaindec.sv
+!i122 6
+L0 1 171
+R6
+R7
+r1
+!s85 0
+31
+R8
+R12
+R9
+!i113 0
+R10
+R11
+vtestbench
+R2
+R3
+R4
+!i10b 1
+!s100 DIHeJIagQBeH=jz91nc]53
+IAaSd^hd^FMURkGBbU5L2e3
+S1
+R1
+w1777035545
+8ELE432_controller_testbenchsv_14-04-2026.sv
+FELE432_controller_testbenchsv_14-04-2026.sv
+!i122 6
+L0 6 96
+R6
+R7
+r1
+!s85 0
+31
+R8
+R12
+R9
+!i113 0
+R10
+R11
