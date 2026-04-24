@@ -1,6 +1,6 @@
 set_global_assignment -name FAMILY "Cyclone V"
 set_global_assignment -name DEVICE 5CGXFC7C7F23C8
-set_global_assignment -name TOP_LEVEL_ENTITY controller
+set_global_assignment -name TOP_LEVEL_ENTITY top
 set_global_assignment -name ORIGINAL_QUARTUS_VERSION 25.1STD.0
 set_global_assignment -name PROJECT_CREATION_TIME_DATE "15:31:00  APRIL 20, 2026"
 set_global_assignment -name LAST_QUARTUS_VERSION "25.1std.0 Lite Edition"
@@ -19,6 +19,11 @@ set_global_assignment -name SYSTEMVERILOG_FILE controller.sv
 set_global_assignment -name SYSTEMVERILOG_FILE maindec.sv
 set_global_assignment -name SYSTEMVERILOG_FILE aludec.sv
 set_global_assignment -name SYSTEMVERILOG_FILE instrdec.sv
+set_global_assignment -name SYSTEMVERILOG_FILE building_blocks.sv
+set_global_assignment -name SYSTEMVERILOG_FILE datapath.sv
+set_global_assignment -name SYSTEMVERILOG_FILE riscv.sv
+set_global_assignment -name SYSTEMVERILOG_FILE memory.sv
+set_global_assignment -name SYSTEMVERILOG_FILE top.sv
 set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
 set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
 set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
@@ -31,5 +36,6 @@ set_global_assignment -name EDA_TEST_BENCH_NAME testbench -section_id eda_simula
 set_global_assignment -name EDA_DESIGN_INSTANCE_NAME NA -section_id testbench
 set_global_assignment -name EDA_TEST_BENCH_MODULE_NAME testbench -section_id testbench
 
-set_global_assignment -name EDA_TEST_BENCH_FILE "ELE432_controller_testbenchsv_14-04-2026.sv" -section_id testbench
+set_global_assignment -name EDA_TEST_BENCH_FILE "riscv_testbench.sv" -section_id testbench
+
 set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top

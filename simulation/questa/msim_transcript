@@ -27,65 +27,130 @@
 # 
 # vlog -sv -work work +incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv {C:/Users/furka/Projects/ELE432_MulticycleRiscv/controller.sv}
 # Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
-# Start time: 16:01:02 on Apr 24,2026
+# Start time: 19:43:09 on Apr 24,2026
 # vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv" C:/Users/furka/Projects/ELE432_MulticycleRiscv/controller.sv 
 # ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
 # -- Compiling module controller
 # 
 # Top level modules:
 # 	controller
-# End time: 16:01:03 on Apr 24,2026, Elapsed time: 0:00:01
+# End time: 19:43:09 on Apr 24,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vlog -sv -work work +incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv {C:/Users/furka/Projects/ELE432_MulticycleRiscv/maindec.sv}
 # Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
-# Start time: 16:01:03 on Apr 24,2026
+# Start time: 19:43:09 on Apr 24,2026
 # vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv" C:/Users/furka/Projects/ELE432_MulticycleRiscv/maindec.sv 
 # ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
 # -- Compiling module maindec
 # 
 # Top level modules:
 # 	maindec
-# End time: 16:01:03 on Apr 24,2026, Elapsed time: 0:00:00
+# End time: 19:43:09 on Apr 24,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vlog -sv -work work +incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv {C:/Users/furka/Projects/ELE432_MulticycleRiscv/aludec.sv}
 # Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
-# Start time: 16:01:03 on Apr 24,2026
+# Start time: 19:43:10 on Apr 24,2026
 # vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv" C:/Users/furka/Projects/ELE432_MulticycleRiscv/aludec.sv 
 # ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
 # -- Compiling module aludec
 # 
 # Top level modules:
 # 	aludec
-# End time: 16:01:03 on Apr 24,2026, Elapsed time: 0:00:00
+# End time: 19:43:10 on Apr 24,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vlog -sv -work work +incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv {C:/Users/furka/Projects/ELE432_MulticycleRiscv/instrdec.sv}
 # Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
-# Start time: 16:01:04 on Apr 24,2026
+# Start time: 19:43:10 on Apr 24,2026
 # vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv" C:/Users/furka/Projects/ELE432_MulticycleRiscv/instrdec.sv 
 # ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
 # -- Compiling module instrdec
 # 
 # Top level modules:
 # 	instrdec
-# End time: 16:01:04 on Apr 24,2026, Elapsed time: 0:00:00
+# End time: 19:43:10 on Apr 24,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv {C:/Users/furka/Projects/ELE432_MulticycleRiscv/building_blocks.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 19:43:10 on Apr 24,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv" C:/Users/furka/Projects/ELE432_MulticycleRiscv/building_blocks.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module flopr
+# -- Compiling module flopenr
+# -- Compiling module mux3
+# -- Compiling module regfile
+# -- Compiling module extend
+# -- Compiling module alu
+# 
+# Top level modules:
+# 	flopr
+# 	flopenr
+# 	mux3
+# 	regfile
+# 	extend
+# 	alu
+# End time: 19:43:10 on Apr 24,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv {C:/Users/furka/Projects/ELE432_MulticycleRiscv/datapath.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 19:43:11 on Apr 24,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv" C:/Users/furka/Projects/ELE432_MulticycleRiscv/datapath.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module datapath
+# 
+# Top level modules:
+# 	datapath
+# End time: 19:43:11 on Apr 24,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv {C:/Users/furka/Projects/ELE432_MulticycleRiscv/riscv.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 19:43:11 on Apr 24,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv" C:/Users/furka/Projects/ELE432_MulticycleRiscv/riscv.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module riscv
+# 
+# Top level modules:
+# 	riscv
+# End time: 19:43:11 on Apr 24,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv {C:/Users/furka/Projects/ELE432_MulticycleRiscv/top.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 19:43:11 on Apr 24,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv" C:/Users/furka/Projects/ELE432_MulticycleRiscv/top.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module top
+# 
+# Top level modules:
+# 	top
+# End time: 19:43:11 on Apr 24,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv -work work +incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv {C:/Users/furka/Projects/ELE432_MulticycleRiscv/memory.sv}
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 19:43:12 on Apr 24,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv" C:/Users/furka/Projects/ELE432_MulticycleRiscv/memory.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# -- Compiling module mem
+# 
+# Top level modules:
+# 	mem
+# End time: 19:43:12 on Apr 24,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # 
-# vlog -sv -work work +incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv {C:/Users/furka/Projects/ELE432_MulticycleRiscv/ELE432_controller_testbenchsv_14-04-2026.sv}
+# vlog -sv -work work +incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv {C:/Users/furka/Projects/ELE432_MulticycleRiscv/riscv_testbench.sv}
 # Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
-# Start time: 16:01:04 on Apr 24,2026
-# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv" C:/Users/furka/Projects/ELE432_MulticycleRiscv/ELE432_controller_testbenchsv_14-04-2026.sv 
+# Start time: 19:43:12 on Apr 24,2026
+# vlog -reportprogress 300 -sv -work work "+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv" C:/Users/furka/Projects/ELE432_MulticycleRiscv/riscv_testbench.sv 
 # ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
 # -- Compiling module testbench
 # 
 # Top level modules:
 # 	testbench
-# End time: 16:01:04 on Apr 24,2026, Elapsed time: 0:00:00
+# End time: 19:43:12 on Apr 24,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # 
 # vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs="+acc"  testbench
 # ** Note: (vsim-220) 'modelsim.ini' is used as the ini file.
 # vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work -voptargs=""+acc"" testbench 
-# Start time: 16:01:05 on Apr 24,2026
+# Start time: 19:43:12 on Apr 24,2026
 # ** Note: (vsim-3812) Design is being optimized...
 # ** Warning: (vopt-10908) Some optimizations are turned off because the +acc switch is in effect.
 # ** Note: (vopt-220) 'modelsim.ini' is used as the ini file.
@@ -93,10 +158,20 @@
 # ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
 # Loading sv_std.std
 # Loading work.testbench(fast)
+# Loading work.top(fast)
+# Loading work.riscv(fast)
 # Loading work.controller(fast)
 # Loading work.maindec(fast)
 # Loading work.aludec(fast)
 # Loading work.instrdec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.flopr(fast)
+# Loading work.regfile(fast)
+# Loading work.extend(fast)
+# Loading work.mux3(fast)
+# Loading work.alu(fast)
+# Loading work.mem(fast)
 # 
 # add wave *
 # view structure
@@ -104,7 +179,56 @@
 # view signals
 # .main_pane.objects.interior.cs.body.tree
 # run -all
-#         40 tests completed with          0 errors
-# ** Note: $stop    : C:/Users/furka/Projects/ELE432_MulticycleRiscv/ELE432_controller_testbenchsv_14-04-2026.sv(97)
-#    Time: 415 ps  Iteration: 1  Instance: /testbench
-# Break in Module testbench at C:/Users/furka/Projects/ELE432_MulticycleRiscv/ELE432_controller_testbenchsv_14-04-2026.sv line 97
+# Simulation succeeded
+# ** Note: $stop    : C:/Users/furka/Projects/ELE432_MulticycleRiscv/riscv_testbench.sv(31)
+#    Time: 725 ps  Iteration: 1  Instance: /testbench
+# Break in Module testbench at C:/Users/furka/Projects/ELE432_MulticycleRiscv/riscv_testbench.sv line 31
+# UVM Details: design does not contain any  UVM components, UVM debugging is disabled, or an  unknown questa_uvm_pkg has been loaded.
+do ../../run_processor_tb.do
+# Questa Altera Starter FPGA Edition-64 vlog 2025.2 Compiler 2025.05 May 31 2025
+# Start time: 19:59:07 on Apr 24,2026
+# vlog -reportprogress 300 -sv building_blocks.sv controller.sv maindec.sv aludec.sv instrdec.sv datapath.sv riscv.sv memory.sv top.sv riscv_testbench.sv 
+# ** Note: (vlog-220) 'modelsim.ini' is used as the ini file.
+# ** Error: (vlog-7) Failed to open design unit file "building_blocks.sv" in read mode.
+# No such file or directory. (errno = ENOENT)
+# End time: 19:59:08 on Apr 24,2026, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0
+# ** Error: c:/altera_lite/25.1std/questa_fse/win64/vlog failed.
+# Error in macro ./../../run_processor_tb.do line 5
+# c:/altera_lite/25.1std/questa_fse/win64/vlog failed.
+#     while executing
+# "vlog -sv building_blocks.sv controller.sv maindec.sv aludec.sv instrdec.sv datapath.sv riscv.sv memory.sv top.sv riscv_testbench.sv"
+do run_processor_tb.do
+# Cannot open macro file: run_processor_tb.do
+
+add wave -radix hexadecimal sim:/testbench/dut/rvs/dp/PC
+add wave -radix hexadecimal sim:/testbench/dut/rvs/dp/Instr
+add wave -radix unsigned     sim:/testbench/dut/rvs/c/md/state
+add wave -radix hexadecimal sim:/testbench/dut/rvs/dp/SrcA
+add wave -radix hexadecimal sim:/testbench/dut/rvs/dp/SrcB
+add wave -radix hexadecimal sim:/testbench/dut/rvs/dp/ALUResult
+
+restart -f
+# ** Note: (vsim-12125) Error and warning message counts have been reset to '0' because of 'restart'.
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading work.testbench(fast)
+# Loading work.top(fast)
+# Loading work.riscv(fast)
+# Loading work.controller(fast)
+# Loading work.maindec(fast)
+# Loading work.aludec(fast)
+# Loading work.instrdec(fast)
+# Loading work.datapath(fast)
+# Loading work.flopenr(fast)
+# Loading work.flopr(fast)
+# Loading work.regfile(fast)
+# Loading work.extend(fast)
+# Loading work.mux3(fast)
+# Loading work.alu(fast)
+# Loading work.mem(fast)
+run -all
+# Simulation succeeded
+# ** Note: $stop    : C:/Users/furka/Projects/ELE432_MulticycleRiscv/riscv_testbench.sv(31)
+#    Time: 725 ps  Iteration: 1  Instance: /testbench
+# Break in Module testbench at C:/Users/furka/Projects/ELE432_MulticycleRiscv/riscv_testbench.sv line 31

@@ -14,49 +14,75 @@ Z1 dC:/Users/furka/Projects/ELE432_MulticycleRiscv/simulation/questa
 T_opt
 !i145 1
 !i144 0
-!s110 1777035667
-VXS<;Vf=@L3_k=0L4nLHAV2
+!s110 1777048995
+V]Hc;NdmWhV7?_=WN^mA[^3
 04 9 4 work testbench fast 0
-=1-f80dacb401f7-69eb6991-2f9-7424
+=1-f80dacb401f7-69eb9da1-3b4-3bcc
 R0
 !s12f OEM100
 !s12b OEM100
-!s124 OEM10U5 
+!s124 OEM10U22 
 !s135 nogc
 o-quiet -auto_acc_if_foreign -work work -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cyclonev_ver -L cyclonev_hssi_ver -L cyclonev_pcie_hip_ver -L rtl_work -L work +acc
 tCvgOpt 0 defaultOptions 1107585188
 n@_opt
 OL;O;2025.2;82
+valu
+Z2 2C:/Users/furka/Projects/ELE432_MulticycleRiscv/building_blocks.sv
+Z3 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
+Z4 !s110 1777048990
+!i10b 1
+!s100 2:PMOhznAc;m>lCYmFSSi1
+Iao=DFJbfh86Nk9i<[7Hna1
+S1
+R1
+Z5 w1777048013
+Z6 8C:/Users/furka/Projects/ELE432_MulticycleRiscv/building_blocks.sv
+Z7 FC:/Users/furka/Projects/ELE432_MulticycleRiscv/building_blocks.sv
+!i122 4
+L0 89 21
+Z8 VDg1SIo80bB@j0V0VzS_@n1
+Z9 OL;L;2025.2;82
+r1
+!s85 0
+31
+Z10 !s108 1777048990.000000
+Z11 !s107 C:/Users/furka/Projects/ELE432_MulticycleRiscv/building_blocks.sv|
+Z12 !s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv|C:/Users/furka/Projects/ELE432_MulticycleRiscv/building_blocks.sv|
+!i113 0
+Z13 o-sv -work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z14 !s92 -sv -work work +incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z15 tCvgOpt 0 defaultOptions 1085333592
 valudec
 2C:/Users/furka/Projects/ELE432_MulticycleRiscv/aludec.sv
-Z2 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
-Z3 !s110 1777035663
+R3
+R4
 !i10b 1
 !s100 <6DeVMm9g8iJaPo0A29Ra0
 I6X1BW47FGQmZ]AEncen]13
 S1
 R1
-Z4 w1776851945
+Z16 w1776851945
 8C:/Users/furka/Projects/ELE432_MulticycleRiscv/aludec.sv
 FC:/Users/furka/Projects/ELE432_MulticycleRiscv/aludec.sv
 !i122 2
 L0 1 29
-Z5 VDg1SIo80bB@j0V0VzS_@n1
-Z6 OL;L;2025.2;82
+R8
+R9
 r1
 !s85 0
 31
-Z7 !s108 1777035663.000000
+R10
 !s107 C:/Users/furka/Projects/ELE432_MulticycleRiscv/aludec.sv|
 !s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv|C:/Users/furka/Projects/ELE432_MulticycleRiscv/aludec.sv|
 !i113 0
-Z8 o-sv -work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
-Z9 !s92 -sv -work work +incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
-Z10 tCvgOpt 0 defaultOptions 1085333592
+R13
+R14
+R15
 vcontroller
 2C:/Users/furka/Projects/ELE432_MulticycleRiscv/controller.sv
-R2
 R3
+Z17 !s110 1777048989
 !i10b 1
 !s100 SaTW54fEKCc[zMmK=cz>?1
 Igjah3g@j90FRNL?WeAF`o1
@@ -67,22 +93,126 @@ w1776687694
 FC:/Users/furka/Projects/ELE432_MulticycleRiscv/controller.sv
 !i122 0
 L0 1 52
-R5
-R6
+R8
+R9
 r1
 !s85 0
 31
-!s108 1777035662.000000
+Z18 !s108 1777048989.000000
 !s107 C:/Users/furka/Projects/ELE432_MulticycleRiscv/controller.sv|
 !s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv|C:/Users/furka/Projects/ELE432_MulticycleRiscv/controller.sv|
 !i113 0
+R13
+R14
+R15
+vdatapath
+2C:/Users/furka/Projects/ELE432_MulticycleRiscv/datapath.sv
+R3
+Z19 !s110 1777048991
+!i10b 1
+!s100 O6nUh^^La2fC?L4]8AA0S0
+IMQlH4OmW>Jf8L^lPUCFGY0
+S1
+R1
+R5
+8C:/Users/furka/Projects/ELE432_MulticycleRiscv/datapath.sv
+FC:/Users/furka/Projects/ELE432_MulticycleRiscv/datapath.sv
+!i122 5
+L0 1 71
 R8
 R9
+r1
+!s85 0
+31
+Z20 !s108 1777048991.000000
+!s107 C:/Users/furka/Projects/ELE432_MulticycleRiscv/datapath.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv|C:/Users/furka/Projects/ELE432_MulticycleRiscv/datapath.sv|
+!i113 0
+R13
+R14
+R15
+vextend
+R2
+R3
+R4
+!i10b 1
+!s100 32Vcdi9PFA0Tl]Lo5iBQl2
+IOUY0^@C2:=@8c6Lc_a=BD1
+S1
+R1
+R5
+R6
+R7
+!i122 4
+L0 72 16
+R8
+R9
+r1
+!s85 0
+31
 R10
+R11
+R12
+!i113 0
+R13
+R14
+R15
+vflopenr
+R2
+R3
+R4
+!i10b 1
+!s100 :kJU;c7]d=TOTcb6STSJL0
+Ii@6zOaRh^f^Q9OIfTW2k>0
+S1
+R1
+R5
+R6
+R7
+!i122 4
+L0 16 15
+R8
+R9
+r1
+!s85 0
+31
+R10
+R11
+R12
+!i113 0
+R13
+R14
+R15
+vflopr
+R2
+R3
+R4
+!i10b 1
+!s100 nbNVFYHKI>hAn=?oRT0_^1
+II50ek@<CV<B=6i__dYCB23
+S1
+R1
+R5
+R6
+R7
+!i122 4
+L0 1 14
+R8
+R9
+r1
+!s85 0
+31
+R10
+R11
+R12
+!i113 0
+R13
+R14
+R15
 vinstrdec
 2C:/Users/furka/Projects/ELE432_MulticycleRiscv/instrdec.sv
-R2
-Z11 !s110 1777035664
+R3
+R4
 !i10b 1
 !s100 6Q0J4lgB;PkL[^Nm]]Wi03
 IRz7hz8;]g=6hh?Y4J4jEe0
@@ -93,67 +223,197 @@ w1777031093
 FC:/Users/furka/Projects/ELE432_MulticycleRiscv/instrdec.sv
 !i122 3
 L0 1 16
-R5
-R6
+R8
+R9
 r1
 !s85 0
 31
-Z12 !s108 1777035664.000000
+R10
 !s107 C:/Users/furka/Projects/ELE432_MulticycleRiscv/instrdec.sv|
 !s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv|C:/Users/furka/Projects/ELE432_MulticycleRiscv/instrdec.sv|
 !i113 0
-R8
-R9
-R10
+R13
+R14
+R15
 vmaindec
 2C:/Users/furka/Projects/ELE432_MulticycleRiscv/maindec.sv
-R2
 R3
+R17
 !i10b 1
 !s100 8jBEk2``FhkaIS]>[zFED2
 I;8VWS<MKk_QH`;T;k3`zW2
 S1
 R1
-R4
+R16
 8C:/Users/furka/Projects/ELE432_MulticycleRiscv/maindec.sv
 FC:/Users/furka/Projects/ELE432_MulticycleRiscv/maindec.sv
 !i122 1
 L0 1 171
-R5
-R6
+R8
+R9
 r1
 !s85 0
 31
-R7
+R18
 !s107 C:/Users/furka/Projects/ELE432_MulticycleRiscv/maindec.sv|
 !s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv|C:/Users/furka/Projects/ELE432_MulticycleRiscv/maindec.sv|
 !i113 0
-R8
-R9
-R10
-vtestbench
-2C:/Users/furka/Projects/ELE432_MulticycleRiscv/ELE432_controller_testbenchsv_14-04-2026.sv
-R2
-R11
+R13
+R14
+R15
+vmem
+2C:/Users/furka/Projects/ELE432_MulticycleRiscv/memory.sv
+R3
+Z21 !s110 1777048992
 !i10b 1
-!s100 DIHeJIagQBeH=jz91nc]53
-I3O0Z9Y2BHeBgczJegEiJJ2
+!s100 LNbC5IU36^SM5DVNjbfgR3
+IWEi2d:RCn@f^R@m?cA:Q63
 S1
 R1
-w1777035545
-8C:/Users/furka/Projects/ELE432_MulticycleRiscv/ELE432_controller_testbenchsv_14-04-2026.sv
-FC:/Users/furka/Projects/ELE432_MulticycleRiscv/ELE432_controller_testbenchsv_14-04-2026.sv
-!i122 4
-L0 6 96
-R5
-R6
+w1777048103
+8C:/Users/furka/Projects/ELE432_MulticycleRiscv/memory.sv
+FC:/Users/furka/Projects/ELE432_MulticycleRiscv/memory.sv
+!i122 8
+L0 1 20
+R8
+R9
 r1
 !s85 0
 31
-R12
-!s107 C:/Users/furka/Projects/ELE432_MulticycleRiscv/ELE432_controller_testbenchsv_14-04-2026.sv|
-!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv|C:/Users/furka/Projects/ELE432_MulticycleRiscv/ELE432_controller_testbenchsv_14-04-2026.sv|
+Z22 !s108 1777048992.000000
+!s107 C:/Users/furka/Projects/ELE432_MulticycleRiscv/memory.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv|C:/Users/furka/Projects/ELE432_MulticycleRiscv/memory.sv|
 !i113 0
+R13
+R14
+R15
+vmux3
+R2
+R3
+R4
+!i10b 1
+!s100 gH9;WP><PmmFK`1:=2F<`1
+IUj]1_eO;4V@ldEH36m8Ra2
+S1
+R1
+R5
+R6
+R7
+!i122 4
+L0 32 17
 R8
 R9
+r1
+!s85 0
+31
 R10
+R11
+R12
+!i113 0
+R13
+R14
+R15
+vregfile
+R2
+R3
+R4
+!i10b 1
+!s100 i`_Yai=Xg;2H9LlT`8;if2
+I]3KG8^RNj8dnOFjPmh@eB1
+S1
+R1
+R5
+R6
+R7
+!i122 4
+L0 50 21
+R8
+R9
+r1
+!s85 0
+31
+R10
+R11
+R12
+!i113 0
+R13
+R14
+R15
+vriscv
+2C:/Users/furka/Projects/ELE432_MulticycleRiscv/riscv.sv
+R3
+R19
+!i10b 1
+!s100 ;VL100:DUSal?WJ@HKk;Q1
+I8JFim<EPQZzh>e_i]9C8z1
+S1
+R1
+R5
+8C:/Users/furka/Projects/ELE432_MulticycleRiscv/riscv.sv
+FC:/Users/furka/Projects/ELE432_MulticycleRiscv/riscv.sv
+!i122 6
+L0 1 64
+R8
+R9
+r1
+!s85 0
+31
+R20
+!s107 C:/Users/furka/Projects/ELE432_MulticycleRiscv/riscv.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv|C:/Users/furka/Projects/ELE432_MulticycleRiscv/riscv.sv|
+!i113 0
+R13
+R14
+R15
+vtestbench
+2C:/Users/furka/Projects/ELE432_MulticycleRiscv/riscv_testbench.sv
+R3
+R21
+!i10b 1
+!s100 RoRN<CjYPjZ0=8IWLAGk50
+I:gVCSlbVOLeR]5B8_dO1C2
+S1
+R1
+R5
+8C:/Users/furka/Projects/ELE432_MulticycleRiscv/riscv_testbench.sv
+FC:/Users/furka/Projects/ELE432_MulticycleRiscv/riscv_testbench.sv
+!i122 9
+L0 1 38
+R8
+R9
+r1
+!s85 0
+31
+R22
+!s107 C:/Users/furka/Projects/ELE432_MulticycleRiscv/riscv_testbench.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv|C:/Users/furka/Projects/ELE432_MulticycleRiscv/riscv_testbench.sv|
+!i113 0
+R13
+R14
+R15
+vtop
+2C:/Users/furka/Projects/ELE432_MulticycleRiscv/top.sv
+R3
+R19
+!i10b 1
+!s100 cK8k2o`6]4F6>EEj2Yl;o1
+I8N3@FL>BeeIhUWCN8>R:30
+S1
+R1
+R5
+8C:/Users/furka/Projects/ELE432_MulticycleRiscv/top.sv
+FC:/Users/furka/Projects/ELE432_MulticycleRiscv/top.sv
+!i122 7
+L0 1 28
+R8
+R9
+r1
+!s85 0
+31
+R20
+!s107 C:/Users/furka/Projects/ELE432_MulticycleRiscv/top.sv|
+!s90 -reportprogress|300|-sv|-work|work|+incdir+C:/Users/furka/Projects/ELE432_MulticycleRiscv|C:/Users/furka/Projects/ELE432_MulticycleRiscv/top.sv|
+!i113 0
+R13
+R14
+R15

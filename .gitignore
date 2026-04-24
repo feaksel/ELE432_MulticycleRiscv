@@ -1,6 +1,9 @@
 transcript
 vsim.wlf
 work/
+rtl_work/
+simulation/questa/rtl_work/
+simulation/questa/gate_work/
 modelsim.ini
 *.bak
 *.log
